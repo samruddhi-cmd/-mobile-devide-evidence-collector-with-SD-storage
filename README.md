@@ -102,4 +102,4 @@ Domain: Mobile and Digital Forensics
 
 The complete technical report for this project is available below:
 
-[📄 View Technical Report (PDF)](MNF%20technical%20report.pdf)
+[📄 View Technical Report (PDF)](Technical%20Report%20MNF.pdf)
