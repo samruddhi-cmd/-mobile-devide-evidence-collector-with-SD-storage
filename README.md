@@ -98,3 +98,8 @@ Project: Mobile Device Forensic Evidence Collector with SD Storage
 Technology: ESP32-S3, MicroSD, Arduino IDE, Python, SHA-256
 
 Domain: Mobile and Digital Forensics
+14. Technical Report
+
+The complete technical report for this project is available below:
+
+[📄 View Technical Report (PDF)](MNF%20technical%20report.pdf)
